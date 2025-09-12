@@ -28,14 +28,14 @@ User data, IQ results, and assessments are stored in **Firebase**.
 
 ## 📂 Project Structure
 project-root/
-├── components/ # Reusable UI components
-├── pages/ # Next.js pages
-├── public/ # Static assets
-├── styles/ # CSS / Tailwind files
-├── firebase/ # Firebase export files (JSON)
-├── data/ # Fallback dataset (JSON files)
-├── .env.example # Sample environment variables
-└── README.md # Project documentation
+├── components/ # Reusable UI components  
+├── pages/ # Next.js pages  
+├── public/ # Static assets  
+├── styles/ # CSS / Tailwind files  
+├── firebase/ # Firebase export files (JSON)  
+├── data/ # Fallback dataset (JSON files)  
+├── .env.example # Sample environment variables  
+└── README.md # Project documentation  
 
 ---
 
@@ -86,7 +86,7 @@ The project is deployed and accessible online:
 
 ### Hosting details:
 
-**Frontend:** Vercel
+**Frontend:** Vercel  
 **Database:** Firebase (Firestore + Auth)
 
 
