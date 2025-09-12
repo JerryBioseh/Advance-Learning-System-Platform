@@ -66,11 +66,27 @@ project-root/
 7. Open in browser.
    ```
    http://localhost:3000
- 
 
-Usage:
-Take the IQ test to determine your level.
-Receive tailored learning content.
-Retake the IQ test to update your learning level anytime.
+ ---
+
+## 🤖 LLM Integration
+
+This project integrates with Google Gemini API to dynamically generate assessment questions.
+
+**Primary Source:** Gemini API
+**Fallback:** Local JSON dataset in /data directory (ensures availability during evaluations).
+
+---
+
+## 🌍 Live Deployment
+
+The project is deployed and accessible online:
+
+👉 [Live Demo Link](https://ai-iq-test-learning-platform.vercel.app/) 
+
+### Hosting details:
+
+**Frontend:** Vercel
+**Database:** Firebase (Firestore + Auth)
 
 
