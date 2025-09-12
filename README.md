@@ -27,7 +27,7 @@ User data, IQ results, and assessments are stored in **Firebase**.
 ---
 
 ## 📂 Project Structure
-project-root/
+project-root/  
 ├── components/ # Reusable UI components  
 ├── pages/ # Next.js pages  
 ├── public/ # Static assets  
@@ -73,7 +73,7 @@ project-root/
 
 This project integrates with Google Gemini API to dynamically generate assessment questions.
 
-**Primary Source:** Gemini API
+**Primary Source:** Gemini API  
 **Fallback:** Local JSON dataset in /data directory (ensures availability during evaluations).
 
 ---
